@@ -1,0 +1,2 @@
+policy_id,policyholder_id,policy_type,policy_status,start_date,end_date,coverage_limit,annual_premium,updated_at
+POL-2061,PH-1051,HEALTH,ACTIVE,2026-12-02,2027-12-01,500000,12500.0,2026-12-02 11:10:00

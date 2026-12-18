@@ -1,0 +1,3 @@
+policyholder_id,full_name,email,city,risk_tier,kyc_status,updated_at
+PH-1001,Customer_1,customer1@example.com,Bengaluru,LOW,VERIFIED,2026-12-02 11:00:00
+PH-1051,Customer_51,customer51@example.com,Chennai,MEDIUM,VERIFIED,2026-12-02 11:05:00
