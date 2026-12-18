@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: bronze
+    database: INSURANCE_DB
+    schema: BRONZE
+    tables:
+      - name: raw_policyholders
+      - name: raw_policies
+      - name: raw_claims

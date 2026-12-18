@@ -1,0 +1,33 @@
+version: 2
+
+models:
+  - name: dim_policyholders
+    columns:
+      - name: policyholder_id
+        tests:
+          - unique
+          - not_null
+  - name: dim_policies
+    columns:
+      - name: policy_id
+        tests:
+          - unique
+          - not_null
+      - name: policyholder_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_policyholders')
+              field: policyholder_id
+  - name: fct_claims
+    columns:
+      - name: claim_id
+        tests:
+          - unique
+          - not_null
+      - name: policy_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_policies')
+              field: policy_id
